@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your cart | MEXMARV</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">MEXMARV</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="fabrics.html">Fabrics</a>
+      <a href="#">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalog">
+      <h1>Your cart</h1>
+      <div id="cart-list"></div>
+      <button id="clear-cart">Clear cart</button>
+
+      <form id="checkout-form" class="order-form">
+        <h3>Place your order</h3>
+
+        <label for="checkout-name">Full name</label>
+        <input type="text" id="checkout-name" required>
+
+        <label for="checkout-phone">Phone or WhatsApp</label>
+        <input type="tel" id="checkout-phone" required>
+
+        <button type="submit">Place order</button>
+      </form>
+
+      <p id="checkout-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MEXMARV: Tailoring &amp; Fabrics</p>
+    <a href="contact.html">Contact us</a>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

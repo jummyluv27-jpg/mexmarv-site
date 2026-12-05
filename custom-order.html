@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom order | MEXMARV</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">MEXMARV</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="fabrics.html">Fabrics</a>
+      <a href="#">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalog">
+      <h1>Custom order</h1>
+      <p>Tell us the style and fabric you want. We will contact you to confirm.</p>
+
+      <form id="order-form" class="order-form">
+        <label for="name">Full name</label>
+        <input type="text" id="name" required>
+
+        <label for="style">Style</label>
+        <select id="style">
+          <option>Aso-ebi</option>
+          <option>Gown</option>
+          <option>Skirt and blouse</option>
+          <option>Other</option>
+        </select>
+
+        <label for="fabric">Fabric</label>
+        <select id="fabric">
+          <option>Ankara</option>
+          <option>Adire</option>
+          <option>Flower Crepe</option>
+          <option>Chiffon</option>
+        </select>
+
+        <label for="phone">Phone or WhatsApp</label>
+        <input type="tel" id="phone" required>
+
+        <button type="submit">Submit order request</button>
+        <p id="order-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>MEXMARV: Tailoring &amp; Fabrics</p>
+    <a href="contact.html">Contact us</a>
+  </footer>
+
+  <script src="order.js"></script>
+</body>
+</html>
