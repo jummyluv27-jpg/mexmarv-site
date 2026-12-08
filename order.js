@@ -12,7 +12,7 @@ form.addEventListener("submit", async function (event) {
   };
 
   try {
-    const response = await fetch("http://localhost:3000/orders", {
+    const response = await fetch(API_URL + "/orders", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(order)

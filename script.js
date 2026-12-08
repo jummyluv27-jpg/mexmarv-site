@@ -13,7 +13,7 @@ function addToCart(name, button) {
 
 async function loadFabrics() {
   try {
-    const response = await fetch("http://localhost:3000/fabrics");
+    const response = await fetch(API_URL + "/fabrics");
     if (!response.ok) throw new Error("Request failed");
     const fabrics = await response.json();
 

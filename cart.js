@@ -13,7 +13,7 @@ async function showCart() {
   }
 
   try {
-    const response = await fetch("http://localhost:3000/fabrics");
+    const response = await fetch(API_URL + "/fabrics");
     if (!response.ok) throw new Error("Request failed");
     const fabrics = await response.json();
 
@@ -62,7 +62,7 @@ form.addEventListener("submit", async function (event) {
   };
 
   try {
-    const response = await fetch("http://localhost:3000/checkout", {
+    const response = await fetch(API_URL + "/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(order)
