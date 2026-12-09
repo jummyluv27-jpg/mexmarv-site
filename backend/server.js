@@ -15,10 +15,10 @@ const ORDERS_FILE = path.join(__dirname, "orders.json");
 let ordersCollection = null;
 
 const FABRICS = [
-  { id: 1, name: "Ankara", price: 4500 },
-  { id: 2, name: "Adire", price: 6000 },
-  { id: 3, name: "Flower Crepe", price: 5000 },
-  { id: 4, name: "Chiffon", price: 3500 }
+  { id: 1, name: "Ankara", price: 2000 },
+  { id: 2, name: "Flower Crepe", price: 1500 },
+  { id: 3, name: "Duchess", price: 1500 },
+  { id: 4, name: "Kampala", price: 2500 }
 ];
 
 async function connectDb() {
