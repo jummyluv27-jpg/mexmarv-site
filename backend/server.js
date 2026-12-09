@@ -134,7 +134,7 @@ app.post("/checkout", async function (req, res) {
 
 app.get("/orders", async function (req, res) {
   try {
-    if (req.query.key !== ADMIN_KEY) {
+    if (req.get("x-admin-key") !== ADMIN_KEY) {
       return res.status(401).json({ error: "Not allowed" });
     }
     res.json(await readOrders());

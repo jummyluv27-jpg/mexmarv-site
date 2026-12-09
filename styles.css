@@ -173,3 +173,24 @@ button:hover {
     max-height: 360px;
   }
 }
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #F7F2E7;
+}
+
+th, td {
+  border: 1px solid #D8CDB4;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #EDE6D6;
+}
